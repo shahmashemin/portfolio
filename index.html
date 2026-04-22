@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun P | Django Full Stack Developer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            background: #3d3e42;
+            color: white;
+            padding: 50px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid white;
+        }
+
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-text h1 {
+            font-size: 2.8rem;
+        }
+
+        .header-text p {
+            font-size: 1.3rem;
+            opacity: 0.8;
+        }
+
+        .content {
+            display: flex;
+        }
+
+        aside {
+            flex: 1;
+            background: #ede6de;
+            padding: 40px;
+        }
+
+        main {
+            flex: 2;
+            padding: 40px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .contact-item {
+            margin-bottom: 10px;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            margin-bottom: 10px;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+        }
+
+        .job-title {
+            font-weight: bold;
+        }
+
+        .job-date {
+            font-size: 0.9rem;
+            color: gray;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        @media(max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <header>
+        <div class="profile-img">
+            <img src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGVyc29ufGVufDB8fDB8fHww" alt="profile">
+        </div>
+        <div class="header-text">
+            <h1>shahma shemin</h1>
+            <p>BSc Computer Science | Django Full Stack Developer</p>
+        </div>
+    </header>
+
+    <div class="content">
+
+        <aside>
+
+            <h2>Contact</h2>
+            <div class="contact-item"><i class="fa fa-envelope"></i> shahmashemin24@gmail.com</div>
+            <div class="contact-item"><i class="fa fa-phone"></i> +91 9400316036</div>
+            <div class="contact-item"><i class="fa fa-location-dot"></i> malappuram, Kerala</div>
+
+            <br>
+
+            <h2>Education</h2>
+            <p><strong>BSc Computer Science</strong></p>
+            <p>Calicut University</p>
+            <p>2024 - 2028</p>
+
+            <br>
+
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>Python - Proficient</li>
+                <li>Django Framework - Proficient</li>
+                <li>Django Full Stack Development</li>
+                <li>HTML & CSS - Proficient</li>
+                <li>JavaScript - Basic</li>
+                <li>MySQL / DBMS - Basic</li>
+                <li>Git & GitHub - Proficient</li>
+                <li>Netlify Deployment - Proficient</li>
+                <li>C Programming - Basic</li>
+            </ul>
+
+        </aside>
+
+        <main>
+
+            <h2>Summary</h2>
+            <p>
+                BSc Computer Science graduate with strong skills in Python and Django Full Stack Development.
+                Experienced in building dynamic web applications using Django, HTML, CSS, and JavaScript.
+                Skilled in GitHub version control and deploying projects using Netlify.
+                Familiar with database management and backend integration.
+                Passionate about developing scalable web applications.
+            </p>
+
+            <br>
+
+            <h2>Projects</h2>
+
+            <div class="experience-item">
+                <div class="job-title">Django CRUD Web Application</div>
+                <div class="job-date">Academic Project</div>
+                <ul>
+                    <li>Developed a full-stack web application using Django.</li>
+                    <li>Implemented CRUD operations.</li>
+                    <li>Used HTML & CSS for frontend.</li>
+                    <li>Connected MySQL database.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="job-title">Django REST API Project</div>
+                <div class="job-date">Practice Project</div>
+                <ul>
+                    <li>Built APIs using Django REST Framework.</li>
+                    <li>Tested APIs using Postman.</li>
+                    <li>Integrated frontend with backend APIs.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="job-title">Responsive Portfolio Website</div>
+                <div class="job-date">Personal Project</div>
+                <ul>
+                    <li>Designed responsive UI using HTML, CSS, JS.</li>
+                    <li>Deployed using Netlify.</li>
+                    <li>Managed code using GitHub.</li>
+                </ul>
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>
